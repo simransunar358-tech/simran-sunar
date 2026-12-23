@@ -1,0 +1,247 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+.header {
+    background-color: blue;
+    padding: 40px;
+    text-align: center;
+}
+
+.logo {
+    color: white;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 14px;
+
+
+}
+
+/* pseudo class */
+.nav-item:hover {
+    background-color: red;
+    border-radius: 12px;
+
+}
+
+.image-1 {
+    width: 200px;
+    height: 200px;
+    border-radius: 500px;
+
+}
+
+.para {
+    text-align: center;
+    padding: 40px;
+}
+
+.para-1 {
+    color: red;
+    font-weight: bold;
+}
+
+.para-2 {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.para-3 {
+    margin-bottom: 20px;
+}
+
+.primary-btn {
+    background-color: orangered;
+    padding: 6px 12px;
+    border-radius: 16px;
+    color: white;
+}
+
+.secondary-btn {
+    padding: 6px 12px;
+    border-radius: 16px;
+    border: 2px solid orangered;
+    color: orangered;
+}
+
+.my-goal {
+    background-color: yellowgreen;
+    padding: 6px 20px;
+    border-left: 3px solid orangered;
+}
+
+.border {
+    border-bottom: 1px dashed gray;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.under-1 {
+    color: red;
+}
+
+.main-background {
+    background-color: blanchedalmond;
+    padding: 60px 30px;
+    border-top: 2px solid red;
+}
+
+.about-me {
+    width: 400px;
+    background-color: white;
+    padding: 20px;
+    margin: auto;
+    text-align: left;
+}
+
+.lili {
+    list-style: none;
+}
+
+.my-skill {
+    margin-top: 10px;
+    width: 400px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 5px;
+    border: 6px;
+    background-color: white;
+}
+
+.skill {
+    color: navy;
+    border-bottom: 2px solid orangered;
+}
+
+.I-can-use {
+    font-size: 18px;
+}
+
+.I-am-learning {
+    font-size: 18px;
+}
+
+.list {
+    list-style: none;
+}
+
+.list-item {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 10px;
+    margin: 4px 4px;
+}
+
+.my-project {
+    text-align: center;
+    width: 400px;
+    background-color: white;
+    padding: 20px;
+    margin: auto
+}
+
+.h2 {
+    font-size: 20px;
+    text-align: left;
+}
+
+.profile-page {
+    background-color: yellowgreen;
+    padding: 6px 12px;
+    border-left: 4px solid red;
+    text-align: left;
+    border-top: 2px solid gray;
+    border-bottom: 2px solid gray;
+    border-right: 2px solid gray;
+}
+
+.p1 {
+    text-align: left;
+}
+
+.profile-page:hover {
+    border-top: 2px solid orangered;
+    border-right: 2px solid orangered;
+    border-bottom: 2px solid orangered;
+}
+
+.heading {
+    font-size: 18px;
+}
+
+.heading1 {
+    color: brown;
+    font-size: 18px;
+}
+
+.h2 {
+    color: black;
+}
+
+.Education {
+    font-size: 20px;
+    width: 400px;
+    margin: auto;
+    background-color: white;
+}
+
+td,
+th {
+    border: 1px solid gray;
+    padding: 5px 10px;
+    text-align: left;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th {
+    background-color: blue;
+    color: white;
+}
+
+.contact-me {
+    text-align: left;
+    background-color: white;
+    width: 400px;
+    margin: auto;
+}
+
+.big-box {
+    width: 350px;
+    height: 50px;
+}
+
+.dropdown-box {
+    width: 350px;
+    height: 30px;
+    margin: 4px 4px;
+}
+
+.box {
+    width: 350px;
+    height: 30px;
+    padding: 4px 4px;
+}
+
+.input-button {
+    border-radius: 12px;
+    background-color: orangered;
+    color: white;
+    padding: 6px;
+    border: none;
+}
